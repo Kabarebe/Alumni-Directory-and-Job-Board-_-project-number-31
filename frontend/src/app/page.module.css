@@ -1,0 +1,938 @@
+/* =========================================
+   GLOBAL PAGE
+========================================= */
+
+.page {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #172b4d;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* =========================================
+   HEADER AND NAVIGATION
+========================================= */
+
+.header {
+  min-height: 82px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #edf0f4;
+  gap: 25px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #142c55;
+  font-size: 23px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brandIcon {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #142c55;
+  color: #e2b85c;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.goldText {
+  color: #c69b43;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav a,
+.authLinks a {
+  text-decoration: none;
+  color: #344563;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: #c69b43;
+}
+
+.authLinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.authLinks .joinButton {
+  padding: 12px 19px;
+  border-radius: 6px;
+  background: #c69b43;
+  color: #142c55;
+  transition: background 0.2s ease;
+}
+
+.authLinks .joinButton:hover {
+  background: #d8b35c;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+  min-height: 510px;
+  padding: 75px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 55px;
+  background: #142c55;
+  color: white;
+}
+
+.heroContent {
+  max-width: 650px;
+}
+
+.eyebrow,
+.sectionEyebrow {
+  display: block;
+  color: #d8b35c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.heroContent h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 0 0 22px;
+  letter-spacing: -1.5px;
+}
+
+.heroContent h1 span {
+  display: block;
+  color: #e0b75b;
+}
+
+.heroContent > p {
+  max-width: 570px;
+  color: #dce4f0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.heroButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-block;
+  padding: 15px 23px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.primaryButton {
+  background: #d8b35c;
+  color: #142c55;
+}
+
+.primaryButton:hover {
+  background: #e8c978;
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  border: 1px solid #aab9d0;
+  color: white;
+}
+
+.secondaryButton:hover {
+  background: #ffffff;
+  color: #142c55;
+}
+
+.heroNote {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.noteIcon {
+  width: 21px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #d8b35c;
+  color: #142c55;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* HERO CARD */
+
+.heroCard {
+  width: 310px;
+  min-width: 280px;
+  padding: 30px;
+  border: 1px solid #405779;
+  border-radius: 12px;
+  background: #1b3967;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.cardIcon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d8b35c;
+  color: #142c55;
+  border-radius: 10px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.onlineDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #40c98b;
+}
+
+.cardLabel {
+  color: #d8b35c;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.heroCard h2 {
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.heroCard > p {
+  color: #d1dbea;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.connectionLine {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.avatarSmall {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: -7px;
+  border: 2px solid #1b3967;
+  border-radius: 50%;
+  background: #d8b35c;
+  color: #142c55;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.connectionLine > span {
+  margin-left: 17px;
+  color: #e0e7f0;
+  font-size: 11px;
+}
+
+/* =========================================
+   STATS SECTION
+========================================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 30px 8%;
+  background: #f8f7f3;
+  border-bottom: 1px solid #ece8df;
+}
+
+.stats div {
+  text-align: center;
+  padding: 10px;
+  border-right: 1px solid #e5dfd2;
+}
+
+.stats div:last-child {
+  border-right: none;
+}
+
+.stats h3 {
+  color: #142c55;
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.stats p {
+  color: #7b8493;
+  font-size: 13px;
+}
+
+/* =========================================
+   GENERAL CONTENT SECTIONS
+========================================= */
+
+.section,
+.jobsSection {
+  padding: 75px 8%;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.sectionEyebrow {
+  margin-bottom: 10px;
+  color: #b38b37;
+}
+
+.sectionHeading h2 {
+  font-size: 32px;
+  color: #142c55;
+  margin-bottom: 10px;
+}
+
+.sectionHeading p {
+  color: #788397;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.resultCount {
+  color: #142c55;
+  background: #f4f0e6;
+  padding: 11px 17px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* =========================================
+   SEARCH AND FILTERS
+========================================= */
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.filters input,
+.filters select {
+  padding: 14px;
+  border: 1px solid #dce1e8;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #ffffff;
+  color: #142c55;
+  caret-color: #c69b43;
+  outline-color: #c69b43;
+  min-width: 0;
+}
+
+.filters input {
+  flex: 1;
+}
+
+.filters input::placeholder {
+  color: #788397;
+  opacity: 1;
+}
+
+.filters select {
+  min-width: 210px;
+}
+
+.filters select option {
+  color: #142c55;
+  background: #ffffff;
+}
+
+/* =========================================
+   ALUMNI CARDS
+========================================= */
+
+.alumniGrid,
+.jobsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.alumniCard {
+  padding: 26px;
+  background: white;
+  border: 1px solid #e9edf2;
+  border-radius: 9px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-width: 0;
+}
+
+.alumniCard:hover,
+.jobCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(20, 44, 85, 0.09);
+}
+
+.alumniAvatar {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4edda;
+  color: #142c55;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.alumniCard h3 {
+  color: #142c55;
+  font-size: 18px;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.alumniEmployer {
+  color: #778397;
+  font-size: 14px;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+.alumniDetails {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0;
+  border-top: 1px solid #edf0f4;
+  color: #7b8493;
+  font-size: 12px;
+}
+
+.alumniDetails strong {
+  color: #142c55;
+}
+
+.alumniStatus {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 7px 11px;
+  border-radius: 4px;
+  background: #f4f0e6;
+  color: #876722;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* =========================================
+   SEE MORE ALUMNI BUTTON
+========================================= */
+
+.seeMoreContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 35px;
+  width: 100%;
+}
+
+.seeMoreButton {
+  padding: 14px 32px;
+  background: #142c55;
+  color: #ffffff;
+  border: 2px solid #c69b43;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.seeMoreButton:hover {
+  background: #c69b43;
+  color: #ffffff;
+  border-color: #c69b43;
+  transform: translateY(-2px);
+}
+
+.seeMoreButton:focus-visible {
+  outline: 3px solid #d8b35c;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   JOB OPPORTUNITIES
+========================================= */
+
+.jobsSection {
+  background: #f8f7f3;
+}
+
+.viewAll {
+  color: #a67e2d;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.jobCard {
+  padding: 27px;
+  background: white;
+  border: 1px solid #e9edf2;
+  border-radius: 9px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-width: 0;
+}
+
+.jobIcon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4edda;
+  color: #142c55;
+  border-radius: 8px;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.jobLabel {
+  color: #b38b37;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.jobCard h3 {
+  color: #142c55;
+  font-size: 20px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.jobCard > p {
+  color: #748096;
+  font-size: 14px;
+}
+
+.jobDate {
+  display: block;
+  color: #9aa3b2;
+  font-size: 12px;
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid #edf0f4;
+}
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.cta {
+  text-align: center;
+  padding: 75px 20px;
+  background: #142c55;
+  color: white;
+}
+
+.cta > span {
+  color: #d8b35c;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.cta h2 {
+  font-size: 34px;
+  margin: 17px 0;
+}
+
+.cta p {
+  max-width: 580px;
+  margin: 0 auto;
+  color: #d1dbea;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.ctaButton {
+  display: inline-block;
+  margin-top: 27px;
+  padding: 14px 25px;
+  border-radius: 6px;
+  background: #d8b35c;
+  color: #142c55;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.ctaButton:hover {
+  background: #e8c978;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  padding: 40px 8%;
+  text-align: center;
+  background: #0e2040;
+  color: #cbd5e1;
+}
+
+.footerBrand {
+  color: #e0b75b;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.footer p {
+  margin: 12px 0 22px;
+  font-size: 13px;
+}
+
+.footer div {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.footer div a {
+  color: #e1e7f0;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer div a:hover {
+  color: #d8b35c;
+}
+
+.footer small {
+  color: #8f9bb0;
+  font-size: 11px;
+}
+
+.error {
+  color: #d92d20;
+}
+
+/* =========================================
+   TABLETS AND SMALL LAPTOPS
+========================================= */
+
+@media (max-width: 950px) {
+  .header {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 5%;
+  }
+
+  .hero {
+    padding: 65px 6%;
+    gap: 30px;
+  }
+
+  .heroCard {
+    width: 280px;
+    min-width: 250px;
+  }
+
+  .section,
+  .jobsSection {
+    padding: 65px 6%;
+  }
+
+  .alumniGrid,
+  .jobsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   MOBILE PHONES
+========================================= */
+
+@media (max-width: 650px) {
+  .header {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px 5%;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+
+  .nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 20px;
+  }
+
+  .nav a {
+    font-size: 13px;
+  }
+
+  .authLinks {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 55px 7%;
+  }
+
+  .heroContent {
+    width: 100%;
+  }
+
+  .heroContent h1 {
+    font-size: clamp(34px, 9vw, 42px);
+    letter-spacing: -1px;
+  }
+
+  .heroContent > p {
+    font-size: 14px;
+  }
+
+  .heroCard {
+    display: none;
+  }
+
+  .heroButtons {
+    gap: 10px;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    padding: 13px 17px;
+    font-size: 13px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 20px 4%;
+  }
+
+  .stats div {
+    padding: 15px 8px;
+  }
+
+  .stats div:nth-child(2) {
+    border-right: none;
+  }
+
+  .stats div:nth-child(1),
+  .stats div:nth-child(2) {
+    border-bottom: 1px solid #e5dfd2;
+  }
+
+  .stats h3 {
+    font-size: 15px;
+  }
+
+  .stats p {
+    font-size: 12px;
+  }
+
+  .section,
+  .jobsSection {
+    padding: 50px 6%;
+  }
+
+  .sectionHeading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 27px;
+  }
+
+  .resultCount {
+    padding: 9px 14px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .alumniGrid,
+  .jobsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .alumniCard,
+  .jobCard {
+    padding: 17px;
+  }
+
+  .alumniAvatar {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+
+  .alumniCard h3 {
+    font-size: 15px;
+  }
+
+  .alumniEmployer {
+    font-size: 12px;
+  }
+
+  .alumniDetails {
+    font-size: 11px;
+  }
+
+  .alumniStatus {
+    font-size: 10px;
+  }
+
+  .jobCard h3 {
+    font-size: 16px;
+  }
+
+  .jobCard > p {
+    font-size: 12px;
+  }
+
+  .seeMoreButton {
+    width: 100%;
+    max-width: 280px;
+    padding: 14px 20px;
+  }
+
+  .cta {
+    padding: 55px 7%;
+  }
+
+  .cta h2 {
+    font-size: 27px;
+  }
+
+  .cta p {
+    font-size: 13px;
+  }
+
+  .footer {
+    padding: 35px 6%;
+  }
+
+  .footer div {
+    gap: 18px;
+  }
+}
+
+/* =========================================
+   VERY SMALL PHONES
+========================================= */
+
+@media (max-width: 380px) {
+  .nav {
+    gap: 12px;
+  }
+
+  .nav a {
+    font-size: 12px;
+  }
+
+  .authLinks {
+    flex-wrap: wrap;
+  }
+
+  .heroContent h1 {
+    font-size: 32px;
+  }
+
+  .alumniGrid,
+  .jobsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .alumniCard,
+  .jobCard {
+    padding: 22px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 24px;
+  }
+
+  .cta h2 {
+    font-size: 24px;
+  }
+}

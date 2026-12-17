@@ -1,0 +1,312 @@
+
+.page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #142c55;
+}
+
+.header {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #102447;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.brand {
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand span {
+  color: #d8b35c;
+}
+
+.homeLink {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 11px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 7px;
+  transition: 0.3s;
+}
+
+.homeLink:hover {
+  background: #d8b35c;
+  color: #102447;
+}
+
+.container {
+  width: 90%;
+  max-width: 850px;
+  margin: 55px auto;
+}
+
+.heading {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #bd9138;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.heading h1 {
+  font-size: 36px;
+  margin: 8px 0;
+  color: #142c55;
+}
+
+.heading > p:last-child {
+  color: #69778c;
+  line-height: 1.7;
+}
+
+.profileCard {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 8px 35px rgba(20, 44, 85, 0.08);
+  border: 1px solid #e8edf4;
+}
+
+.profileTop {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #142c55;
+  color: #d8b35c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.profileTop h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.profileTop p {
+  margin: 0;
+  color: #78859a;
+}
+
+.status {
+  margin-left: auto;
+  padding: 9px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.verified {
+  background: #e6f7ed;
+  color: #16834b;
+}
+
+.pending {
+  background: #fff3d9;
+  color: #9b6a0b;
+}
+
+.divider {
+  height: 1px;
+  background: #edf0f5;
+  margin: 28px 0;
+}
+
+.profileCard form h3 {
+  margin-bottom: 25px;
+  font-size: 19px;
+}
+
+.formGroup {
+  margin-bottom: 22px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 9px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #273b5b;
+}
+
+.formGroup input {
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  background: #fff;
+  color: #142c55;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.formGroup input:focus {
+  border-color: #c69b43;
+  box-shadow: 0 0 0 3px rgba(198, 155, 67, 0.12);
+}
+
+.formGroup input::placeholder {
+  color: #a1aabb;
+}
+
+.saveButton {
+  width: 100%;
+  height: 50px;
+  background: #142c55;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.saveButton:hover {
+  background: #c69b43;
+  color: #102447;
+}
+
+.saveButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.protectedNote {
+  margin-top: 25px;
+  padding: 14px;
+  background: #f5f7fb;
+  color: #69778c;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.successMessage {
+  padding: 13px;
+  margin-bottom: 18px;
+  border-radius: 7px;
+  background: #e6f7ed;
+  color: #16834b;
+  font-size: 14px;
+}
+
+.errorMessage {
+  padding: 13px;
+  margin-bottom: 18px;
+  border-radius: 7px;
+  background: #fdeaea;
+  color: #b42318;
+  font-size: 14px;
+}
+
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #142c55;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.errorCard {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(20, 44, 85, 0.08);
+}
+
+.errorCard p {
+  color: #69778c;
+  line-height: 1.7;
+}
+
+.backButton {
+  display: inline-block;
+  padding: 12px 22px;
+  margin-top: 15px;
+  background: #142c55;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.footer {
+  padding: 25px;
+  text-align: center;
+  color: #8290a4;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0 5%;
+    height: 68px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+
+  .homeLink {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .container {
+    width: 92%;
+    margin: 35px auto;
+  }
+
+  .heading h1 {
+    font-size: 29px;
+  }
+
+  .profileCard {
+    padding: 22px 17px;
+  }
+
+  .profileTop {
+    gap: 12px;
+  }
+
+  .avatar {
+    width: 55px;
+    height: 55px;
+    font-size: 23px;
+  }
+
+  .profileTop h2 {
+    font-size: 18px;
+  }
+
+  .status {
+    margin-left: 0;
+  }
+}
